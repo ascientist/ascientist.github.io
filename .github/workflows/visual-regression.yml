@@ -36,7 +36,8 @@ on:
 
 jobs:
   visual-regression:
-    runs-on: ubuntu-latest
+    # Pinned: the locked Playwright (1.58.x) has no browser builds for ubuntu-26.04 (current ubuntu-latest).
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - name: Checkout candidate 🛎️
