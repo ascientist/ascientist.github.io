@@ -1,5 +1,42 @@
 <!-- Metadata, OpenGraph and Schema.org -->
-{% include metadata.liquid %}
+{% capture site_metadata %}{% include metadata.liquid %}{% endcapture %}
+{% if page.url == '/' and site.home_title %}
+  {% comment %} Swap the home page <title> for site.home_title, keeping the rest of the gem's metadata as is. {% endcomment %}
+  {% assign metadata_head = site_metadata | split: '<title>' | first %}
+  {% assign metadata_tail = site_metadata | split: '</title>' | last %}
+  {{ metadata_head }}<title>{{ site.home_title }}</title>{{ metadata_tail }}
+{% else %}
+  {{ site_metadata }}
+{% endif %}
+
+{% if page.url == '/' and site.serve_schema_org %}
+  <!-- Schema.org Person: who the site is about, for search engines and AI agents -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.first_name | append: ' ' | append: site.last_name | jsonify }},
+      "honorificSuffix": "ing.",
+      "jobTitle": "Applied Research Scientist (machine learning)",
+      "worksFor": {"@type": "ResearchOrganization", "name": "Mila – Quebec AI Institute", "url": "https://mila.quebec/en"},
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "Université de Sherbrooke", "url": "https://www.usherbrooke.ca/"},
+        {"@type": "CollegeOrUniversity", "name": "Université de Montréal", "url": "https://www.umontreal.ca/"}
+      ],
+      "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "Licensed engineer (ing.)", "recognizedBy": {"@type": "Organization", "name": "Ordre des ingénieurs du Québec"}},
+      "knowsAbout": ["Machine learning", "AI agents", "Agent memory evaluation", "Reinforcement learning", "World models", "Spiking neural networks", "Retinal prosthetics", "Neuro-AI"],
+      "url": {{ site.url | append: site.baseurl | append: '/' | jsonify }},
+      "image": {{ site.og_image | prepend: site.baseurl | prepend: site.url | jsonify }},
+      "sameAs": [
+        "https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}",
+        "https://orcid.org/{{ site.data.socials.orcid_id }}",
+        "https://github.com/{{ site.data.socials.github_username }}",
+        "https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}",
+        "https://arxiv.org/a/{{ site.data.socials.arxiv_id }}"
+      ]
+    }
+  </script>
+{% endif %}
 
 <!-- Security: Content Security Policy -->
 <!-- Permissive CSP suitable for academic websites. Allows external images, videos, and common embed services. -->

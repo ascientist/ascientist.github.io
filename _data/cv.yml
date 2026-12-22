@@ -1,6 +1,6 @@
 cv:
   name: Jacob Lavoie
-  label: Applied Research Scientist, Mila — Quebec AI Institute
+  label: Applied Research Scientist (machine learning), Mila — Quebec AI Institute
   email: jacob.lavoie@ascientist.io
   location: Montréal, Québec, Canada
   image: ""
@@ -24,20 +24,30 @@ cv:
         position: Applied Research Scientist
         location: Montréal, Québec, Canada
         url: https://mila.quebec/en
-        # TODO(Jacob): confirm start date (and any prior roles) for the Mila position.
+        start_date: 2022-12
+        end_date: present
         summary: >
-          Research at the intersection of neuroscience and AI, including
-          model-based reinforcement learning, world models, and human–machine
-          interfaces.
+          Applied machine learning research with industry partners, including
+          HEAMS (evaluation of agent memory systems, with Mozilla) and a
+          rollout-based world model with offline preference optimization for
+          affective music recommendation.
+
+      - company: Université de Sherbrooke
+        position: Lecturer
+        location: Sherbrooke, Québec, Canada
+        start_date: 2020
+        end_date: 2023
+        summary: >
+          Human sensory systems (GIF480) and human–machine interface design.
 
     Education:
       - institution: Université de Sherbrooke
         location: Sherbrooke, Québec, Canada
         url: https://www.usherbrooke.ca/
-        area: Computer / Electrical Engineering — Neuro-AI, retinal prosthetics
+        area: Electrical engineering (brain–computer interfaces)
         studyType: MSc
+        start_date: 2020
         end_date: 2023
-        # TODO(Jacob): confirm exact MSc start year.
         highlights:
           - >
             Thesis — "Modélisation de l'encodage d'image destinée à la
@@ -47,9 +57,18 @@ cv:
       - institution: Université de Sherbrooke
         location: Sherbrooke, Québec, Canada
         url: https://www.usherbrooke.ca/
-        area: Computer / Electrical Engineering
+        area: Computer engineering
         studyType: BEng
-        # TODO(Jacob): confirm undergraduate program name and start/end years.
+        start_date: 2016
+        end_date: 2019
+
+      - institution: Université de Montréal
+        location: Montréal, Québec, Canada
+        url: https://www.umontreal.ca/
+        area: Neuroscience
+        studyType: BSc
+        start_date: 2013
+        end_date: 2016
 
     Publications:
       - title: "Learning to See via Epiretinal Implant Stimulation in silico with Model-Based Deep Reinforcement Learning"
@@ -70,13 +89,24 @@ cv:
         releaseDate: 2026
         url: https://arxiv.org/abs/2605.28810
 
-      - title: "A 1.6-fJ/Spike Subthreshold Analog Spiking Neuron in 28 nm CMOS"
+      - title: "HEAMS: Holistic Evaluation of Agent Memory Systems"
+        authors:
+          - "C. Goel"
+          - "J. Lavoie"
+          - "et al."
+        publisher: "arXiv:2611.20144"
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2611.20144
+
+      - title: "Analog Spiking Neuron in 28 nm CMOS"
         authors:
           - "M. Besrour"
+          - "S. Zitoun"
           - "J. Lavoie"
           - "et al."
         publisher: "IEEE NEWCAS 2022"
         releaseDate: 2022
+        url: https://doi.org/10.1109/NEWCAS52662.2022.9842088
 
     Interests:
       - name: NeuroAI

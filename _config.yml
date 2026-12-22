@@ -8,13 +8,15 @@ middle_name:
 last_name: Lavoie
 contact_note: >
   The best way to reach me is by email.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Jacob Lavoie — Applied Research Scientist at Mila — Quebec AI Institute, working at the intersection of neuroscience and AI: neuromorphic and spiking neural networks, model-based reinforcement learning and world models, and retinal prosthetics.
+description: >- # ">-" folds newlines and drops the trailing one (keeps the JSON-LD description valid)
+  Jacob Lavoie is an applied machine learning research scientist at Mila – Quebec AI Institute working on AI agent evaluation (HEAMS, with Mozilla), model-based reinforcement learning and neuro-AI for retinal prosthetics.
+# Home page <title> (search result headline); other pages keep "<page> | title". Used by _includes/head.liquid.
+home_title: Jacob Lavoie, ing. | Applied Machine Learning Research Scientist, Mila
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: neuro-AI, neuromorphic computing, spiking neural networks, reinforcement learning, world models, retinal prosthetics, biomedical machine learning, Mila # add your own keywords or leave empty
+keywords: machine learning, AI agents, agent memory, evaluation, reinforcement learning, world models, neuro-AI, spiking neural networks, retinal prosthetics, Mila # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

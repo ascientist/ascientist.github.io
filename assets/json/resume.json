@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Jacob Lavoie",
-    "label": "Applied Research Scientist, Mila — Quebec AI Institute",
+    "label": "Applied Research Scientist (machine learning), Mila — Quebec AI Institute",
     "image": "",
     "email": "jacob.lavoie@ascientist.io",
     "url": "https://ascientist.github.io",
-    "summary": "Applied Research Scientist at Mila — Quebec AI Institute, working at the intersection of neuroscience and AI: model-based reinforcement learning, world models, and neuromorphic/spiking neural networks, with applications to retinal prosthetics and biomedical machine learning.",
+    "summary": "Applied machine learning research scientist at Mila — Quebec AI Institute since 2022, turning research into working systems with industry partners: AI agent evaluation (HEAMS, with Mozilla), model-based reinforcement learning and world models, and earlier neuro-AI work on spiking neural networks for retinal prosthetics. Trained in neuroscience and computer engineering; licensed engineer (ing.) in Quebec.",
     "location": {
       "city": "Montréal",
       "region": "Québec",
@@ -36,11 +36,28 @@
   },
   "work": [
     {
-      "name": "Mila — Quebec AI Institute",
+      "name": "Mila — Quebec AI Institute, Applied Machine Learning Research team",
       "position": "Applied Research Scientist",
       "location": "Montréal, Québec, Canada",
-      "summary": "Research at the hardware/algorithm boundary of neuro-AI: model-based reinforcement learning, world models, and neuromorphic/spiking neural networks, with applications to retinal prosthetics and biomedical machine learning.",
-      "highlights": []
+      "url": "https://mila.quebec/en",
+      "startDate": "2022-12",
+      "endDate": "Present",
+      "summary": "Applied machine learning research with industry partners.",
+      "highlights": [
+        "HEAMS, with Mozilla: evaluation of agent memory systems (performance, efficiency, privacy, user control, security), with a prototype memory system and governance layer.",
+        "AMRS, an affective music recommender deployed on clinical platforms: causal-transformer world model used as an offline simulator; policy from behaviour cloning, fine-tuned with DPO.",
+        "Agentic LLM systems, meta-learning, preference tuning, NLP, computer vision and remote sensing with industry partners."
+      ]
+    },
+    {
+      "name": "Université de Sherbrooke, Department of Electrical and Computer Engineering",
+      "position": "Lecturer",
+      "location": "Sherbrooke, Québec, Canada",
+      "startDate": "2020",
+      "endDate": "2023",
+      "highlights": [
+        "Human sensory systems (GIF480) and human–machine interface design; about 200 students."
+      ]
     }
   ],
   "education": [
@@ -48,76 +65,129 @@
       "institution": "Université de Sherbrooke",
       "location": "Sherbrooke, Québec, Canada",
       "url": "https://www.usherbrooke.ca/",
-      "area": "Image encoding for retinal-implant stimulation",
+      "area": "Electrical engineering (brain–computer interfaces)",
       "studyType": "MSc",
+      "startDate": "2020",
       "endDate": "2023",
       "courses": [],
-      "highlights": ["Thesis: \"Modélisation de l'encodage d'image destinée à la stimulation par un implant rétinien.\""]
+      "highlights": [
+        "Thesis: \"Modélisation de l'encodage d'image destinée à la stimulation par un implant rétinien.\""
+      ]
+    },
+    {
+      "institution": "Université de Sherbrooke",
+      "location": "Sherbrooke, Québec, Canada",
+      "url": "https://www.usherbrooke.ca/",
+      "area": "Computer engineering",
+      "studyType": "BEng",
+      "startDate": "2016",
+      "endDate": "2019",
+      "courses": []
+    },
+    {
+      "institution": "Université de Montréal",
+      "location": "Montréal, Québec, Canada",
+      "url": "https://www.umontreal.ca/",
+      "area": "Neuroscience",
+      "studyType": "BSc",
+      "startDate": "2013",
+      "endDate": "2016",
+      "courses": []
     }
   ],
   "skills": [
     {
-      "name": "Research interests",
+      "name": "Research areas",
       "keywords": [
-        "Neuro-AI",
-        "Neuromorphic & spiking neural networks",
-        "Reinforcement learning & world models",
-        "Retinal / epiretinal prosthetics",
-        "Biomedical machine learning"
+        "AI agents and agent memory evaluation",
+        "Model-based reinforcement learning and world models",
+        "Offline preference optimization",
+        "Spiking neural networks and neuromorphic hardware",
+        "Brain–machine interfaces and retinal prosthetics"
       ]
     }
   ],
   "publications": [
     {
-      "name": "Learning to See via Epiretinal Implant Stimulation in silico with Model-Based Deep Reinforcement Learning",
-      "publisher": "Biomedical Physics & Engineering Express",
-      "releaseDate": "2024",
-      "url": "https://doi.org/10.1088/2057-1976/acf1a5",
-      "summary": "Lavoie, J.; Besrour, M.; Lemaire, W.; Rouat, J.; Fontaine, R.; Plourde, E."
+      "name": "HEAMS: Holistic Evaluation of Agent Memory Systems",
+      "publisher": "arXiv:2611.20144",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2611.20144",
+      "summary": "Goel, C.; Lavoie, J.; Naghshzan, A.; Bannister, J.; Nouri, M.; Bhatia, M.; Harris, M.; Reddy, S.; Fansi Tchango, A.; Marceau Caron, G."
     },
     {
       "name": "Affective Music Recommendation: A Rollout-Based World Model for Offline Preference Optimization",
       "publisher": "arXiv:2605.28810",
       "releaseDate": "2026",
       "url": "https://arxiv.org/abs/2605.28810",
-      "summary": "Chan, A.; Labbé, A.; Lavoie, J.; Bannister, J.; Tchango, A.F.; Lajoie, G.; Charlin, L."
-    },
-    {
-      "name": "Analog spiking neuron in CMOS 28 nm towards large-scale neuromorphic processors",
-      "publisher": "arXiv:2408.07734",
-      "releaseDate": "2024",
-      "url": "https://arxiv.org/abs/2408.07734",
-      "summary": "Besrour, M.; Lavoie, J.; Omrani, T.; Martin-Hardy, G.; Ranjbar-Koleibi, E.; et al."
-    },
-    {
-      "name": "Energy-efficient spiking neural network implementation for a retinal prosthesis",
-      "publisher": "Neuroelectronics, 2(1):1-21",
-      "releaseDate": "2025",
-      "summary": "Besrour, M.; Lavoie, J.; Omrani, T.; Ménard, J.; Ranjbar-Koleibi, E.; et al."
-    },
-    {
-      "name": "Quantized spiking neural networks on FPGA: an application to retinal prosthetics",
-      "publisher": "2023 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
-      "releaseDate": "2023",
-      "summary": "Besrour, M.; Bouchard, S.; Mohanty, R.; Lavoie, J.; Omrani, T.; Gouin-Ferland, B.; et al."
+      "summary": "Chan, A.; Labbé, A.; Lavoie, J.; Bannister, J.; Fansi Tchango, A.; Lajoie, G.; Charlin, L."
     },
     {
       "name": "A 1.6-fJ/Spike Subthreshold Analog Spiking Neuron in 28 nm CMOS",
-      "publisher": "2022 20th IEEE Interregional NEWCAS Conference (NEWCAS)",
-      "releaseDate": "2022",
-      "summary": "Besrour, M.; Zitoun, S.; Lavoie, J.; Omrani, T.; Koua, K.; Benhouria, M.; et al."
+      "publisher": "IEEE Journal on Emerging and Selected Topics in Circuits and Systems",
+      "releaseDate": "2026",
+      "url": "https://doi.org/10.1109/JETCAS.2026.3721358",
+      "summary": "Besrour, M.; Omrani, T.; Lavoie, J.; et al."
     },
     {
-      "name": "How do substance use disorders compare to other psychiatric conditions on structural brain abnormalities? A cross-disorder ENIGMA meta-analysis",
+      "name": "Energy-efficient spiking neural network implementation for a retinal prosthesis",
+      "publisher": "Neuroelectronics, 2(1):0003",
+      "releaseDate": "2025",
+      "url": "https://doi.org/10.55092/neuroelectronics20250003",
+      "summary": "Besrour, M.; Lavoie, J.; Omrani, T.; Ménard, J.; Ranjbar-Koleibi, E.; Martin-Hardy, G.; Koua, K.; Boukadoum, M.; Fontaine, R."
+    },
+    {
+      "name": "Learning to See via Epiretinal Implant Stimulation in silico with Model-Based Deep Reinforcement Learning",
+      "publisher": "Biomedical Physics & Engineering Express, 10(2):025006",
+      "releaseDate": "2024",
+      "url": "https://doi.org/10.1088/2057-1976/acf1a5",
+      "summary": "Lavoie, J.; Besrour, M.; Lemaire, W.; Rouat, J.; Fontaine, R.; Plourde, E."
+    },
+    {
+      "name": "Quantized Spiking Neural Networks on FPGA: An Application to Retinal Prosthetics",
+      "publisher": "2023 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+      "releaseDate": "2023",
+      "url": "https://doi.org/10.1109/BioCAS58349.2023.10388676",
+      "summary": "Besrour, M.; Bouchard, S.; Mohanty, R.; Lavoie, J.; Omrani, T.; Gouin-Ferland, B.; Koua, K.; Therrien, A.C.; Boukadoum, M.; Fontaine, R."
+    },
+    {
+      "name": "Analog Spiking Neuron in 28 nm CMOS",
+      "publisher": "2022 20th IEEE Interregional NEWCAS Conference (NEWCAS)",
+      "releaseDate": "2022",
+      "url": "https://doi.org/10.1109/NEWCAS52662.2022.9842088",
+      "summary": "Besrour, M.; Zitoun, S.; Lavoie, J.; Omrani, T.; Koua, K.; Benhouria, M.; Boukadoum, M.; Fontaine, R."
+    },
+    {
+      "name": "How do substance use disorders compare to other psychiatric conditions on structural brain abnormalities? A cross-disorder meta-analytic comparison using the ENIGMA consortium findings",
       "publisher": "Human Brain Mapping, 43(1):399-413",
       "releaseDate": "2022",
+      "url": "https://doi.org/10.1002/hbm.25114",
       "summary": "Navarri, X.; Afzali, M.H.; Lavoie, J.; Sinha, R.; Stein, D.J.; Momenan, R.; et al."
     },
     {
       "name": "The puzzling question of inhibitory control in Tourette syndrome: A meta-analysis",
       "publisher": "Neuroscience & Biobehavioral Reviews, 80:240-262",
       "releaseDate": "2017",
+      "url": "https://doi.org/10.1016/j.neubiorev.2017.05.006",
       "summary": "Morand-Beaulieu, S.; Grot, S.; Lavoie, J.; Leclerc, J.B.; Luck, D.; Lavoie, M.E."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Licensed engineer (ing.)",
+      "issuer": "Ordre des ingénieurs du Québec",
+      "date": "2026",
+      "url": "https://www.oiq.qc.ca/"
+    }
+  ],
+  "languages": [
+    {
+      "language": "French",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent"
     }
   ]
 }

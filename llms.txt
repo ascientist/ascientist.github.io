@@ -3,9 +3,9 @@ permalink: /llms.txt
 ---
 # Jacob Lavoie
 
-> Applied Research Scientist at Mila — Quebec AI Institute, working at the interface of neuroscience and computer engineering ("putting brains in computers, and computers in brains"). Research focus: neuro-AI at the hardware/algorithm boundary — retinal prosthetics, spiking and neuromorphic neural networks, model-based reinforcement learning and world models, and biomedical machine learning.
+> Jacob Lavoie, ing.: applied machine learning research scientist at Mila — Quebec AI Institute (since 2022). Work: AI agent evaluation (HEAMS, an open benchmark for agent memory systems built with Mozilla), model-based reinforcement learning and world models, and neuro-AI for retinal prosthetics (spiking neural networks on FPGA and analog CMOS).
 
-Jacob Lavoie is trained in both neuroscience and computer engineering and works at the interface of the two. He is especially interested in the ergonomic and security dimensions of AI-leveraged human–machine interfaces (brain–computer interfaces, neurotech). MSc, Université de Sherbrooke (2023). Based in Montréal, Québec, Canada.
+Jacob Lavoie trained in neuroscience (BSc, Université de Montréal) and engineering (BEng in computer engineering and MSc in electrical engineering, Université de Sherbrooke, 2023), and is a licensed engineer (ing.) in Quebec. He taught human sensory systems and human–machine interface design at the Université de Sherbrooke (2020–2023). Based in Montréal, Québec, Canada.
 
 ## Pages
 - [About / Home]({{ site.url }}{{ site.baseurl }}/): research bio, overview, and contact.
@@ -14,11 +14,13 @@ Jacob Lavoie is trained in both neuroscience and computer engineering and works 
 - [Projects]({{ site.url }}{{ site.baseurl }}/projects/): selected research and engineering projects.
 
 ## Selected publications
-- Learning to See via Epiretinal Implant Stimulation in silico with Model-Based Deep Reinforcement Learning — Biomedical Physics & Engineering Express 10(2), 025006 (2024). https://arxiv.org/abs/2606.03118
-- Affective Music Recommendation: A Rollout-Based World Model for Offline Preference Optimization — arXiv:2605.28810 (2026).
-- A 1.6-fJ/Spike Subthreshold Analog Spiking Neuron in 28nm CMOS — NEWCAS 2022. https://arxiv.org/abs/2408.07734
-- Quantized spiking neural networks on FPGA for retinal prosthetics — BioCAS 2023.
-- Energy-efficient spiking neural network for a retinal prosthesis — Neuroelectronics 2(1) (2025).
+- HEAMS: Holistic Evaluation of Agent Memory Systems — arXiv:2611.20144 (2026). https://arxiv.org/abs/2611.20144 — code: https://github.com/milatechtransfer/heams
+- Affective Music Recommendation: A Rollout-Based World Model for Offline Preference Optimization — arXiv:2605.28810 (2026). https://arxiv.org/abs/2605.28810
+- Learning to See via Epiretinal Implant Stimulation in silico with Model-Based Deep Reinforcement Learning — Biomedical Physics & Engineering Express 10(2), 025006 (2024). https://doi.org/10.1088/2057-1976/acf1a5
+- A 1.6-fJ/Spike Subthreshold Analog Spiking Neuron in 28 nm CMOS — IEEE JETCAS (2026). https://doi.org/10.1109/JETCAS.2026.3721358
+- Energy-efficient spiking neural network implementation for a retinal prosthesis — Neuroelectronics 2(1) (2025). https://doi.org/10.55092/neuroelectronics20250003
+- Quantized Spiking Neural Networks on FPGA: An Application to Retinal Prosthetics — IEEE BioCAS 2023. https://doi.org/10.1109/BioCAS58349.2023.10388676
+- Analog Spiking Neuron in 28 nm CMOS — IEEE NEWCAS 2022. https://doi.org/10.1109/NEWCAS52662.2022.9842088
 
 ## Profiles
 - ORCID: https://orcid.org/0000-0003-3741-4701
