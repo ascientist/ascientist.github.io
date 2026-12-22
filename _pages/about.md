@@ -38,4 +38,4 @@ I trained in **neuroscience** (Université de Montréal) and **engineering** (BE
 - **Model-based RL and world models:** epiretinal implant stimulation ([BPEX 2024](https://doi.org/10.1088/2057-1976/acf1a5)) and offline preference optimization for affective music recommendation ([arXiv 2605.28810](https://arxiv.org/abs/2605.28810)).
 - **Neuromorphic computing for neuroprosthetics:** spiking neural networks on FPGA and analog CMOS (BioCAS 2023, NEWCAS 2022, JETCAS 2026, Neuroelectronics 2025).
 
-Feel free to reach out by [email](mailto:jacob.lavoie@ascientist.io), or find my work on [Google Scholar](https://scholar.google.com/citations?user=oPEANqoAAAAJ), [arXiv](https://arxiv.org/a/lavoie_j_1), and [GitHub](https://github.com/ascientist).
+Feel free to reach out by [email](mailto:jacob.lavoie@ascientist.io), or find my work on [Google Scholar](https://scholar.google.com/citations?user=oPEANqoAAAAJ), [arXiv](https://arxiv.org/a/lavoie_j_1), [GitHub](https://github.com/ascientist) and my [Mila directory page](https://mila.quebec/en/directory/jacob-lavoie).
