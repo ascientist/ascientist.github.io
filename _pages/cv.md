@@ -5,7 +5,7 @@ title: cv
 nav: true
 nav_order: 3
 cv_format: jsonresume # options: rendercv, jsonresume
-description: Curriculum vitae of Jacob Lavoie — current role, education, research interests, and publications. An employment-history-complete PDF will be added soon.
+description: Curriculum vitae of Jacob Lavoie — applied machine learning research scientist at Mila. Experience, education, licence and publications.
 toc:
   sidebar: left
 ---
