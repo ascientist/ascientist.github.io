@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm an applied machine learning research scientist at [Mila — Quebec AI Institute](https://mila.quebec/en), where since 2022 I've turned research into working systems with industry partners. I co-developed [HEAMS](https://arxiv.org/abs/2611.20144), an open benchmark for the memory systems of AI agents, built with Mozilla as part of the Mila–Mozilla partnership. I also worked on a rollout-based world model with offline preference optimization for an affective music recommender deployed on clinical platforms.
+I'm an applied machine learning research scientist at [Mila — Quebec AI Institute](https://mila.quebec/en), where since 2022 I've turned research into working systems with industry partners. I'm co-first author of [HEAMS](https://arxiv.org/abs/2611.20144), an open benchmark for the memory systems of AI agents that we built with Mozilla as part of the Mila–Mozilla partnership. I also worked on a rollout-based world model with offline preference optimization for an affective music recommender deployed on clinical platforms.
 
 My earlier work used **model-based deep reinforcement learning** and [spiking and neuromorphic neural networks](/blog/2022/why-spiking-neural-networks-are-the-next-leap-in-ai/) to improve retinal implants, from 4-bit quantized networks on FPGA to an analog spiking neuron in 28 nm CMOS. I like to describe what I do, to the lay person, as **"putting brains in computers, and computers in brains."** I'm especially drawn to the **ergonomic and security** sides of AI-driven human–machine interfaces: not just whether they work, but whether they are usable, safe and trustworthy for the person using them.
 

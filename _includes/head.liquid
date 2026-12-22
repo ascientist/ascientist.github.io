@@ -4,7 +4,8 @@
   {% comment %} Swap the home page <title> for site.home_title, keeping the rest of the gem's metadata as is. {% endcomment %}
   {% assign metadata_head = site_metadata | split: '<title>' | first %}
   {% assign metadata_tail = site_metadata | split: '</title>' | last %}
-  {{ metadata_head }}<title>{{ site.home_title }}</title>{{ metadata_tail }}
+  {{ metadata_head -}}
+  <title>{{ site.home_title }}</title>{{ metadata_tail }}
 {% else %}
   {{ site_metadata }}
 {% endif %}

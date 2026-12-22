@@ -3,7 +3,7 @@ permalink: /llms.txt
 ---
 # Jacob Lavoie
 
-> Jacob Lavoie, ing.: applied machine learning research scientist at Mila — Quebec AI Institute (since 2022). Work: AI agent evaluation (HEAMS, an open benchmark for agent memory systems built with Mozilla), model-based reinforcement learning and world models, and neuro-AI for retinal prosthetics (spiking neural networks on FPGA and analog CMOS).
+> Jacob Lavoie, ing.: applied machine learning research scientist at Mila — Quebec AI Institute (since 2022). Work: AI agent evaluation (co-first author of HEAMS, an open benchmark for agent memory systems built with Mozilla), model-based reinforcement learning and world models, and neuro-AI for retinal prosthetics (spiking neural networks on FPGA and analog CMOS).
 
 Jacob Lavoie trained in neuroscience (BSc, Université de Montréal) and engineering (BEng in computer engineering and MSc in electrical engineering, Université de Sherbrooke, 2023), and is a licensed engineer (ing.) in Quebec. He taught human sensory systems and human–machine interface design at the Université de Sherbrooke (2020–2023). Based in Montréal, Québec, Canada.
 
